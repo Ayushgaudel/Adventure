@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://dbsurbnfd5q0h"]
+
+[ext_resource type="Script" uid="uid://dtb8dheo5gouh" path="res://scripts/hud.gd" id="1_s2f8l"]
+[ext_resource type="FontFile" uid="uid://cepdxic4ugsn4" path="res://assets/Bonus/kenvector_future.ttf" id="2_kee8w"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_ijgdr"]
+font = ExtResource("2_kee8w")
+font_size = 40
+
+[node name="ui" type="CanvasLayer" unique_id=1752876012]
+
+[node name="hud" type="Control" parent="." unique_id=1112725342]
+layout_mode = 3
+anchors_preset = 0
+offset_left = -1.0
+offset_right = 39.0
+offset_bottom = 40.0
+script = ExtResource("1_s2f8l")
+
+[node name="score" type="Label" parent="." unique_id=412412254]
+unique_name_in_owner = true
+offset_right = 180.0
+offset_bottom = 45.0
+text = "SCORE:"
+label_settings = SubResource("LabelSettings_ijgdr")
+horizontal_alignment = 1
+vertical_alignment = 1

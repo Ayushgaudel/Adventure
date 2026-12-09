@@ -5,10 +5,22 @@ extends Node2D
 
 @onready var lasercontainer: Node2D = $lasercontainer
 @onready var enemy_container: Node2D = $"enemy container"
- 
+@onready var hud = $ui/hud
+
+
 var player = null
+var score := 0:
+	
+	
+	
+	set(value):
+			
+		
+		score = value
+		hud.score = score
 
 func _ready():
+	hud.score = 0
 	player = get_tree().get_first_node_in_group("player")
 	
 	assert(player!=null)
@@ -33,7 +45,11 @@ func _on_enemyspawn_timeout() -> void:
 	enemy_container.add_child(e)
 	
 	var x = randf_range(0, get_viewport_rect().size.x )
-	e.global_position = Vector2(x, 20)
+	
+	e.killed.connect(_on_enemy_killed)
+	e.global_position = Vector2(x, 20) 
 	
 
 	
+func _on_enemy_killed(points):
+	score += points

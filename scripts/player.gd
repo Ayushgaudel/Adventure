@@ -1,5 +1,6 @@
 class_name player extends CharacterBody2D
-@export var speed = 500
+@export var speed = 800
+
  
 signal laser_shot(laser_scene, location)
 @onready var muz: Marker2D = $muz
@@ -11,21 +12,20 @@ var shoot_cd := false
 
 
 func _process(delta):
-	
-	
-	
-	if Input.is_action_pressed("shoot"):
-		
+	if Input.is_action_pressed("shoot"):	
 		if !shoot_cd:
 			shoot_cd = true
 			shoot()
 			await get_tree().create_timer(0.1).timeout
 			shoot_cd = false
+			
+			
 func _physics_process(_delta):
 	var direction =  Vector2(Input.get_axis("move_left", "move_right"  ),
 	 Input.get_axis("move_up", "move_down"  ))
 	velocity = direction * speed
 	move_and_slide()
+	global_position = global_position.clamp(Vector2.ZERO, get_viewport_rect().size)
 
 
 func shoot():

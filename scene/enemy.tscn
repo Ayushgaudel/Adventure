@@ -10,17 +10,21 @@ radius = 26.24881
 collision_layer = 2
 collision_mask = 5
 script = ExtResource("1_f87vc")
-hp = 2
+hp = 5
+speed = 100.0
+points = 20
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=2054378065]
+position = Vector2(124.99999, 104)
 scale = Vector2(-0.07054383, -0.058720082)
 texture = ExtResource("1_h08p8")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2049303150]
+position = Vector2(126, 101)
 shape = SubResource("CircleShape2D_33cqm")
 
 [node name="VisibleOnScreenEnabler2D" type="VisibleOnScreenEnabler2D" parent="." unique_id=1081015486]
-position = Vector2(237, 52)
+position = Vector2(124, 60)
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
 [connection signal="screen_exited" from="VisibleOnScreenEnabler2D" to="." method="_on_visible_on_screen_enabler_2d_screen_exited"]

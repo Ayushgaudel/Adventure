@@ -4,8 +4,16 @@
 [ext_resource type="Texture2D" uid="uid://8sggfin1xcbs" path="res://assets/PNG/Lasers/Gemini_Generated_Image.png" id="2_kw3va"]
 
 [node name="diverenemy" unique_id=836167830 instance=ExtResource("1_7iiy6")]
-hp = 1
-speed = 300.0
+hp = 3
+speed = 200.0
+points = 10
 
 [node name="Sprite2D" parent="." index="0" unique_id=2054378065]
+position = Vector2(234.99998, 100)
 texture = ExtResource("2_kw3va")
+
+[node name="CollisionShape2D" parent="." index="1" unique_id=2049303150]
+position = Vector2(237, 99)
+
+[node name="VisibleOnScreenEnabler2D" parent="." index="2" unique_id=1081015486]
+position = Vector2(234, 59)

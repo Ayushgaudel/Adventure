@@ -21,6 +21,9 @@ window/size/viewport_width=540
 window/size/viewport_height=960
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
+window/layer_3="laser"
+window/layer_2="enemy"
+window/layer_1="player"
 
 [editor_plugins]
 
