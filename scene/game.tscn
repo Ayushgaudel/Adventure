@@ -8,10 +8,12 @@
 script = ExtResource("1_dbls1")
 
 [node name="player" parent="." unique_id=739273890 instance=ExtResource("1_5kiuu")]
-position = Vector2(336, 383.00003)
+position = Vector2(273, 883)
 
 [node name="spawnposition" type="Marker2D" parent="." unique_id=753460388]
-position = Vector2(265, 888)
+position = Vector2(260, 878)
 
 [node name="laser" parent="." unique_id=956156444 instance=ExtResource("3_33cqm")]
-position = Vector2(258, 851)
+position = Vector2(258, 871)
+
+[node name="lasercontainer" type="Node2D" parent="." unique_id=675025532]

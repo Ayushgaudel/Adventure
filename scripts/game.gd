@@ -2,6 +2,7 @@ extends Node2D
 
 @onready var spawnposition: Marker2D = $spawnposition
  
+@onready var lasercontainer: Node2D = $lasercontainer
 
 var player = null
 
@@ -10,9 +11,16 @@ func _ready():
 	
 	assert(player!=null)
 	player.global_position = spawnposition.global_position
+	player.laser_shot.connect(_on_player_laser_shot)
 	
 func _process(_delta):
 	if Input.is_action_just_pressed("quit"):
 		get_tree().quit()
 	elif Input.is_action_just_pressed("reset"):
 		get_tree().reload_current_scene()	
+
+
+func _on_player_laser_shot(laser_scene, location):
+	var laser = laser_scene.instantiate()
+	laser.global_position = location
+	lasercontainer.add_child(laser)
