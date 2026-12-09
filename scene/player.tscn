@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://keej7fowktes"]
+
+[ext_resource type="Script" uid="uid://h3kg7wdv0xme" path="res://scripts/player.gd" id="1_hjaqi"]
+[ext_resource type="Texture2D" uid="uid://b5xmkpo446ofg" path="res://assets/PNG/playerShip3_red.png" id="2_hjaqi"]
+
+[node name="player" type="CharacterBody2D" unique_id=739273890 groups=["player"]]
+scale = Vector2(0.8, 0.8)
+motion_mode = 1
+script = ExtResource("1_hjaqi")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1295596044]
+texture_filter = 1
+position = Vector2(-2.499999, -5)
+texture = ExtResource("2_hjaqi")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=672467779]
+scale = Vector2(0.99999994, 0.99999994)
+polygon = PackedVector2Array(-20.000002, -18.750002, -9.999999, -42.499996, 3.7499995, -42.499996, 11.250001, -22.500002, 31.250004, -1.2500001, 37.500004, 6.2500005, 41.250004, 11.250001, 43.749996, 18.749998, 41.250004, 22.500002, 12.500001, 30.000004, 4.9999995, 31.249996, -9.999999, 31.249996, -21.250002, 26.250002, -44.999996, 14.999998, -44.999996, 18.749998, -47.499996, 19.999998, -50.000004, 17.500002, -45.000004, 10.000001, -41.250004, 5.0000005, -40.000004, 2.5000002, -33.750004, -5.0000005)

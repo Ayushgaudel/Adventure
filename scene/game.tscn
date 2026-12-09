@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://c6ox1e2mpuged"]
+
+[ext_resource type="PackedScene" uid="uid://keej7fowktes" path="res://scene/player.tscn" id="1_5kiuu"]
+[ext_resource type="Script" uid="uid://b0dy3i7sdwndr" path="res://scripts/game.gd" id="1_dbls1"]
+[ext_resource type="PackedScene" uid="uid://1raw7p0b5tdg" path="res://scene/laser.tscn" id="3_33cqm"]
+
+[node name="game" type="Node2D" unique_id=1309006431]
+script = ExtResource("1_dbls1")
+
+[node name="player" parent="." unique_id=739273890 instance=ExtResource("1_5kiuu")]
+position = Vector2(336, 383.00003)
+
+[node name="spawnposition" type="Marker2D" parent="." unique_id=753460388]
+position = Vector2(265, 888)
+
+[node name="laser" parent="." unique_id=956156444 instance=ExtResource("3_33cqm")]
+position = Vector2(258, 851)
