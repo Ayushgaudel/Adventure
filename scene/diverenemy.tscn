@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://dh7w0yhlloe85"]
+
+[ext_resource type="PackedScene" uid="uid://clkkhcrq7v06i" path="res://scene/enemy.tscn" id="1_7iiy6"]
+[ext_resource type="Texture2D" uid="uid://8sggfin1xcbs" path="res://assets/PNG/Lasers/Gemini_Generated_Image.png" id="2_kw3va"]
+
+[node name="diverenemy" unique_id=836167830 instance=ExtResource("1_7iiy6")]
+position = Vector2(-1, 0)
+speed = 300.0
+
+[node name="Sprite2D" parent="." index="0" unique_id=2054378065]
+texture = ExtResource("2_kw3va")

@@ -1,11 +1,15 @@
 [gd_scene format=3 uid="uid://clkkhcrq7v06i"]
 
+[ext_resource type="Script" uid="uid://c4e4kbd3vmtdj" path="res://scripts/enemy.gd" id="1_f87vc"]
 [ext_resource type="Texture2D" uid="uid://cre35u81k503v" path="res://assets/PNG/amritreal.png" id="1_h08p8"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_33cqm"]
 radius = 26.24881
 
 [node name="enemy" type="Area2D" unique_id=836167830]
+collision_layer = 2
+collision_mask = 5
+script = ExtResource("1_f87vc")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=2054378065]
 position = Vector2(237.27359, 105.87976)
@@ -18,3 +22,6 @@ shape = SubResource("CircleShape2D_33cqm")
 
 [node name="VisibleOnScreenEnabler2D" type="VisibleOnScreenEnabler2D" parent="." unique_id=1081015486]
 position = Vector2(237, 52)
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="screen_exited" from="VisibleOnScreenEnabler2D" to="." method="_on_visible_on_screen_enabler_2d_screen_exited"]

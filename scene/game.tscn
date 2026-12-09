@@ -3,9 +3,15 @@
 [ext_resource type="PackedScene" uid="uid://keej7fowktes" path="res://scene/player.tscn" id="1_5kiuu"]
 [ext_resource type="Script" uid="uid://b0dy3i7sdwndr" path="res://scripts/game.gd" id="1_dbls1"]
 [ext_resource type="PackedScene" uid="uid://1raw7p0b5tdg" path="res://scene/laser.tscn" id="3_33cqm"]
+[ext_resource type="PackedScene" uid="uid://dh7w0yhlloe85" path="res://scene/diverenemy.tscn" id="4_p1ry8"]
+[ext_resource type="PackedScene" uid="uid://clkkhcrq7v06i" path="res://scene/enemy.tscn" id="4_xwcet"]
 
 [node name="game" type="Node2D" unique_id=1309006431]
 script = ExtResource("1_dbls1")
+enemy_scene = Array[PackedScene]([ExtResource("4_xwcet"), ExtResource("4_p1ry8")])
+
+[node name="enemyspawn" type="Timer" parent="." unique_id=132770470]
+autostart = true
 
 [node name="player" parent="." unique_id=739273890 instance=ExtResource("1_5kiuu")]
 position = Vector2(273, 883)
@@ -14,6 +20,17 @@ position = Vector2(273, 883)
 position = Vector2(260, 878)
 
 [node name="laser" parent="." unique_id=956156444 instance=ExtResource("3_33cqm")]
-position = Vector2(258, 871)
+position = Vector2(418, 851)
 
 [node name="lasercontainer" type="Node2D" parent="." unique_id=675025532]
+
+[node name="enemy container" type="Node2D" parent="." unique_id=556833757]
+position = Vector2(107, 120)
+
+[node name="diverenemy" parent="enemy container" unique_id=836167830 instance=ExtResource("4_p1ry8")]
+position = Vector2(-25, -132)
+
+[node name="enemy" parent="enemy container" unique_id=1826706411 instance=ExtResource("4_xwcet")]
+position = Vector2(-184, -130)
+
+[connection signal="timeout" from="enemyspawn" to="." method="_on_enemyspawn_timeout"]

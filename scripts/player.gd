@@ -1,4 +1,4 @@
-extends CharacterBody2D
+class_name player extends CharacterBody2D
 @export var speed = 500
  
 signal laser_shot(laser_scene, location)
@@ -30,3 +30,7 @@ func _physics_process(_delta):
 
 func shoot():
 	laser_shot.emit(laser_scene, muz.global_position) 
+	
+	
+func die():
+	queue_free()  
