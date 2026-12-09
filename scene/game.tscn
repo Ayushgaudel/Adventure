@@ -31,6 +31,6 @@ position = Vector2(107, 120)
 position = Vector2(-25, -132)
 
 [node name="enemy" parent="enemy container" unique_id=1826706411 instance=ExtResource("4_xwcet")]
-position = Vector2(-184, -130)
+position = Vector2(-267, -134)
 
 [connection signal="timeout" from="enemyspawn" to="." method="_on_enemyspawn_timeout"]

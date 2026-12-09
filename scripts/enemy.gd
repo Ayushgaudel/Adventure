@@ -1,6 +1,6 @@
 class_name enemy extends Area2D
 
-
+@export var hp = 1
 @export var speed = 150.0
 
 func _physics_process(delta):
@@ -22,3 +22,11 @@ func _on_body_entered(body: Node2D) -> void:
 
 func _on_visible_on_screen_enabler_2d_screen_exited() -> void:
 	queue_free()
+
+
+func take_damage(amount):
+	hp -= amount
+	if hp <= 0:
+		
+		die()
+	

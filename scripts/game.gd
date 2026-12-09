@@ -32,7 +32,8 @@ func _on_enemyspawn_timeout() -> void:
 	var e = enemy_scene.pick_random().instantiate()
 	enemy_container.add_child(e)
 	
-	var x = randf_range(50, get_viewport_rect().size.x - 50)
+	var x = randf_range(0, get_viewport_rect().size.x )
 	e.global_position = Vector2(x, 20)
-	print("spawn x =", x)
+	
+
 	

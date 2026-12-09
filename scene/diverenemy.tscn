@@ -4,7 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://8sggfin1xcbs" path="res://assets/PNG/Lasers/Gemini_Generated_Image.png" id="2_kw3va"]
 
 [node name="diverenemy" unique_id=836167830 instance=ExtResource("1_7iiy6")]
-position = Vector2(-1, 0)
+hp = 1
 speed = 300.0
 
 [node name="Sprite2D" parent="." index="0" unique_id=2054378065]
