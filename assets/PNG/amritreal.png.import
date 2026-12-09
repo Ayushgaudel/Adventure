@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://brudx3s6oqr7u"
-path="res://.godot/imported/laserGreen03.png-1806dea37e134a40ed3dbf92a710d5a7.ctex"
+uid="uid://cre35u81k503v"
+path="res://.godot/imported/amritreal.png-dd68c11153c80824b6b198da659dcc10.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/PNG/Lasers/laserGreen03.png"
-dest_files=["res://.godot/imported/laserGreen03.png-1806dea37e134a40ed3dbf92a710d5a7.ctex"]
+source_file="res://assets/PNG/amritreal.png"
+dest_files=["res://.godot/imported/amritreal.png-dd68c11153c80824b6b198da659dcc10.ctex"]
 
 [params]
 
