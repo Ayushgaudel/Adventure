@@ -3,20 +3,34 @@
 [ext_resource type="PackedScene" uid="uid://keej7fowktes" path="res://scene/player.tscn" id="1_5kiuu"]
 [ext_resource type="Script" uid="uid://b0dy3i7sdwndr" path="res://scripts/game.gd" id="1_dbls1"]
 [ext_resource type="PackedScene" uid="uid://1raw7p0b5tdg" path="res://scene/laser.tscn" id="3_33cqm"]
+[ext_resource type="AudioStream" uid="uid://cb4cub1tf8s7p" path="res://assets/Bonus/real123.ogg" id="4_17rxn"]
 [ext_resource type="PackedScene" uid="uid://dh7w0yhlloe85" path="res://scene/diverenemy.tscn" id="4_p1ry8"]
 [ext_resource type="PackedScene" uid="uid://dbsurbnfd5q0h" path="res://scene/ui.tscn" id="4_xlg7c"]
 [ext_resource type="PackedScene" uid="uid://clkkhcrq7v06i" path="res://scene/enemy.tscn" id="4_xwcet"]
 [ext_resource type="PackedScene" uid="uid://jpk3rrbbm2vi" path="res://scene/gameover.tscn" id="5_qpk70"]
+[ext_resource type="Texture2D" uid="uid://dtmr5fj4d87ew" path="res://assets/Backgrounds/darkPurple.png" id="8_ll5lq"]
 
 [node name="game" type="Node2D" unique_id=1309006431]
 script = ExtResource("1_dbls1")
 enemy_scene = Array[PackedScene]([ExtResource("4_xwcet"), ExtResource("4_p1ry8")])
 
+[node name="sfx" type="Node" parent="." unique_id=1155484510]
+
+[node name="lasersound" type="AudioStreamPlayer" parent="sfx" unique_id=1636352368]
+stream = ExtResource("4_17rxn")
+max_polyphony = 2
+
+[node name="die" type="AudioStreamPlayer" parent="sfx" unique_id=189033901]
+stream = ExtResource("4_17rxn")
+max_polyphony = 2
+
 [node name="ui" parent="." unique_id=1752876012 instance=ExtResource("4_xlg7c")]
 
 [node name="gameover" parent="ui" unique_id=831910243 instance=ExtResource("5_qpk70")]
+visible = false
 
 [node name="enemyspawn" type="Timer" parent="." unique_id=132770470]
+wait_time = 2.0
 autostart = true
 
 [node name="player" parent="." unique_id=739273890 instance=ExtResource("1_5kiuu")]
@@ -39,5 +53,17 @@ position = Vector2(145, -158)
 
 [node name="enemy" parent="enemy container" unique_id=1826706411 instance=ExtResource("4_xwcet")]
 position = Vector2(-71, -161)
+
+[node name="Background" type="ParallaxBackground" parent="." unique_id=216984293]
+
+[node name="ParallaxLayer" type="ParallaxLayer" parent="Background" unique_id=1088812459]
+motion_mirroring = Vector2(0, 960)
+
+[node name="Sprite2D" type="Sprite2D" parent="Background/ParallaxLayer" unique_id=882808457]
+texture_repeat = 2
+texture = ExtResource("8_ll5lq")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 540, 960)
 
 [connection signal="timeout" from="enemyspawn" to="." method="_on_enemyspawn_timeout"]

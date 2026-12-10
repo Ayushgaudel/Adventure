@@ -4,11 +4,11 @@
 [ext_resource type="FontFile" uid="uid://b0d8upovqu00m" path="res://assets/Bonus/PixelOperator8-Bold.ttf" id="1_igyxd"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dd8jn"]
-bg_color = Color(0.2205811, 0.7368641, 1.0479999, 0.498)
-corner_radius_top_left = 28
-corner_radius_top_right = 28
-corner_radius_bottom_right = 28
-corner_radius_bottom_left = 28
+bg_color = Color(0.22107555, 0.7365447, 1.0479823, 0.78400004)
+corner_radius_top_left = 50
+corner_radius_top_right = 50
+corner_radius_bottom_right = 50
+corner_radius_bottom_left = 50
 corner_detail = 20
 
 [sub_resource type="LabelSettings" id="LabelSettings_wlb43"]

@@ -3,14 +3,22 @@ class_name player extends CharacterBody2D
 
  
 signal laser_shot(laser_scene, location)
+signal killed 
+
+
 @onready var muz: Marker2D = $muz
 
 var laser_scene = preload("res://scene/laser.tscn")
 var shoot_cd := false
-
+var touching:= false
+func _input(event):
+	if event is InputEventScreenDrag:
+		global_position += event.relative
+	if event is InputEventScreenTouch:
+		touching = event.pressed	
 
 func _process(delta):
-	if Input.is_action_pressed("shoot"):	
+	if Input.is_action_pressed("shoot") or touching:	
 		if !shoot_cd:
 			shoot_cd = true
 			shoot()
@@ -31,4 +39,5 @@ func shoot():
 	
 	
 func die():
+	killed.emit()
 	queue_free()  
