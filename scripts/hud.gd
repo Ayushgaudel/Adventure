@@ -1,7 +1,15 @@
 extends Control
 
 
-@onready var score: Label = %score:
+@onready var scorelabel: Label = %scorelabel
 
+
+
+var score: int = 0:
+	
+	
 	set(value):
-		%score.text = "SCORE : " + str(value)
+		score = value
+		scorelabel.text = "SCORE:" + str(value)
+
+	

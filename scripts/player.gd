@@ -5,8 +5,6 @@ class_name player extends CharacterBody2D
 signal laser_shot(laser_scene, location)
 @onready var muz: Marker2D = $muz
 
-
-
 var laser_scene = preload("res://scene/laser.tscn")
 var shoot_cd := false
 

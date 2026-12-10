@@ -17,7 +17,7 @@ offset_right = 39.0
 offset_bottom = 40.0
 script = ExtResource("1_s2f8l")
 
-[node name="score" type="Label" parent="." unique_id=412412254]
+[node name="scorelabel" type="Label" parent="." unique_id=412412254]
 unique_name_in_owner = true
 offset_right = 180.0
 offset_bottom = 45.0

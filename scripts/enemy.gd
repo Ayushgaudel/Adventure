@@ -29,7 +29,7 @@ func _on_visible_on_screen_enabler_2d_screen_exited() -> void:
 func take_damage(amount):
 	hp -= amount
 	if hp <= 0:
-		killed.emit(points ) 
+		killed.emit(points)
 		
 		die()
 	

@@ -6,12 +6,15 @@
 [ext_resource type="PackedScene" uid="uid://dh7w0yhlloe85" path="res://scene/diverenemy.tscn" id="4_p1ry8"]
 [ext_resource type="PackedScene" uid="uid://dbsurbnfd5q0h" path="res://scene/ui.tscn" id="4_xlg7c"]
 [ext_resource type="PackedScene" uid="uid://clkkhcrq7v06i" path="res://scene/enemy.tscn" id="4_xwcet"]
+[ext_resource type="PackedScene" uid="uid://jpk3rrbbm2vi" path="res://scene/gameover.tscn" id="5_qpk70"]
 
 [node name="game" type="Node2D" unique_id=1309006431]
 script = ExtResource("1_dbls1")
 enemy_scene = Array[PackedScene]([ExtResource("4_xwcet"), ExtResource("4_p1ry8")])
 
 [node name="ui" parent="." unique_id=1752876012 instance=ExtResource("4_xlg7c")]
+
+[node name="gameover" parent="ui" unique_id=831910243 instance=ExtResource("5_qpk70")]
 
 [node name="enemyspawn" type="Timer" parent="." unique_id=132770470]
 autostart = true
